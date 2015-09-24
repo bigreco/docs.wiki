@@ -8,14 +8,18 @@
     (function() {
 
         <!-- Jquery Code Starts -->
-        var brJq = document.createElement('script'); brJq.type = 'text/javascript'; brJq.async = false;
+        var brJq = document.createElement('script'); 
+        brJq.type = 'text/javascript'; brJq.async = false;
         brJq.src = 'https://code.jquery.com/jquery-2.1.4.min.js';
-        (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(brJq);
+        (document.getElementsByTagName('head')[0] || 
+        document.getElementsByTagName('body')[0]).appendChild(brJq);
         <!-- Jquery Code Ends -->
 
-        var brJs = document.createElement('script'); brJs.type = 'text/javascript'; brJs.async = false;
+        var brJs = document.createElement('script'); 
+        brJs.type = 'text/javascript'; brJs.async = false;
         brJs.src = '//d18twuc9uisynt.cloudfront.net/js/brEmbed.js';
-        (document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(brJs);
+        (document.getElementsByTagName('head')[0] ||
+        document.getElementsByTagName('body')[0]).appendChild(brJs);
     })();
 </script>
 
