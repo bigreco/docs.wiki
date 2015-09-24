@@ -29,11 +29,13 @@
 
 ### HTML Metadata
 
-Attributes 
-brAction  : product view page / add to cart page / order success page
-brProduct : product view page / add to cart page / order success page 
-            multiple products in cart / order: comma separated
-brUser    : all pages. when user is logged in
+Attributes   
+```json
+brAction  : product view page / add to cart page / order success page  
+brProduct : product view page / add to cart page / order success page   
+            multiple products in cart / order: comma separated  
+brUser    : all pages. when user is logged in  
+```
 
 ```html
 <div brProduct="<product id>" style="height:0px;"></div>
