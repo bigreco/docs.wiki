@@ -48,3 +48,8 @@ brUser    : all pages. when user is logged in
 <div brUser="<user id>" style="height:0px;"/></div>
 <div brAction="<cart / view / order>" style="height:0px;"/></div>
 ```
+
+#### CheckList
+Replaced ```<br client key>```  
+Replaced html attribute tags dynamically  
+
