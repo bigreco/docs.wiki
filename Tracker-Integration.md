@@ -1,7 +1,7 @@
 ### JavaScript Snippet
 
 Javascript code to be included in each page.
-Replace ```html <br client key> ``` with your client key (provided in email).
+Replace ```<br client key> ``` with your client key (provided in email).
 
 ```html
 <!-- Start of br tracker Code -->
@@ -33,7 +33,7 @@ Replace ```html <br client key> ``` with your client key (provided in email).
 ### HTML Metadata
 
 Include following html meta tags in respective pages
-Replace ```html <product id>, <user id>, <cart / view / order> ``` values dynamically.
+Replace ```<product id>, <user id>, <cart / view / order> ``` values dynamically.
 
 Attributes   
 ```json
