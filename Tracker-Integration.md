@@ -29,7 +29,7 @@
 
 ### HTML Metadata
 
-Attributes
+Attributes 
 brAction  : product view page / add to cart page / order success page
 brProduct : product view page / add to cart page / order success page 
             multiple products in cart / order: comma separated
