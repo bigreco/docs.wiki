@@ -1,10 +1,6 @@
-Tracker Documentation:
+### JavaScript Snippet
 
 ```html
-<div brProduct="<product id>" style="height:0px;"></div>
-<div brUser="<user id>" style="height:0px;"/></div>
-<div brAction="<cart / view / order / wish>" style="height:0px;"/></div> <!--cart, view, order, wishlist -->
-
 <!-- Start of Async br tracker Code -->
 <!-- if JQuery is present please comment jquery code.-->
 <script type="text/javascript">
@@ -24,4 +20,12 @@ Tracker Documentation:
 </script>
 
 <!-- End of Async br tracker Code -->
+```
+
+### HTML Metadata
+
+```html
+<div brProduct="<product id>" style="height:0px;"></div>
+<div brUser="<user id>" style="height:0px;"/></div>
+<div brAction="<cart / view / order / wish>" style="height:0px;"/></div> <!--cart, view, order, wishlist -->
 ```
