@@ -32,7 +32,7 @@ Replace ```<br client key> ``` with your client key (provided in email).
 
 ### HTML Metadata
 
-Include following html meta tags in respective pages
+Include following html meta tags in respective pages.  
 Replace ```<product id>, <user id>, <cart / view / order> ``` values dynamically.
 
 Attributes   
