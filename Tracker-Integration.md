@@ -1,12 +1,13 @@
 ### JavaScript Snippet
 
 ```html
-<!-- Start of Async br tracker Code -->
-<!-- if JQuery is present please comment jquery code.-->
+<!-- Start of br tracker Code -->
+
 <script type="text/javascript">
     var brClient = "babyoye";
     (function() {
-
+    
+        <!-- if JQuery is present please comment jquery code. -->
         <!-- Jquery Code Starts -->
         var brJq = document.createElement('script'); 
         brJq.type = 'text/javascript'; brJq.async = false;
@@ -23,13 +24,19 @@
     })();
 </script>
 
-<!-- End of Async br tracker Code -->
+<!-- End of br tracker Code -->
 ```
 
 ### HTML Metadata
 
+Attributes
+brAction  : product view page / add to cart page / order success page
+brProduct : product view page / add to cart page / order success page 
+            multiple products in cart / order: comma separated
+brUser    : all pages. when user is logged in
+
 ```html
 <div brProduct="<product id>" style="height:0px;"></div>
 <div brUser="<user id>" style="height:0px;"/></div>
-<div brAction="<cart / view / order / wish>" style="height:0px;"/></div>
+<div brAction="<cart / view / order>" style="height:0px;"/></div>
 ```
