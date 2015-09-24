@@ -27,5 +27,5 @@
 ```html
 <div brProduct="<product id>" style="height:0px;"></div>
 <div brUser="<user id>" style="height:0px;"/></div>
-<div brAction="<cart / view / order / wish>" style="height:0px;"/></div> <!--cart, view, order, wishlist -->
+<div brAction="<cart / view / order / wish>" style="height:0px;"/></div>
 ```
